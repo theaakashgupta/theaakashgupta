@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aakash Gupta</h1>
-<h3 align="center">Aspiring Data Scientist | Machine Learning Enthusiast | Full-Stack AI Engineer</h3>
+<h3 align="center">Aspiring Data Scientist | AI/ML Engineer (LLM Agents, RAG, MCP)</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aakashsahuu"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
