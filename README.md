@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aakash Gupta</h1>
-<h3 align="center">Aspiring Data Scientist | Machine Learning Enthusiast | Full-Stack Vibe Coder</h3>
+<h3 align="center">Aspiring Data Scientist | Machine Learning Enthusiast | Full-Stack AI Engineer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aakashsahuu"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -12,7 +12,7 @@
 
 - 🎓 Aspiring **Data Scientist**, deep-diving into **Machine Learning** and applied AI.
 - 🤖 Collaborating on projects across the **Machine Learning** field — models, pipelines, and real-world applications.
-- 💻 A **vibe coder** at heart — I love building full-stack projects end to end, from idea to deployment.
+- 💻 An **AI engineer** at heart — I love building full-stack projects end to end, from idea to deployment.
 - 🧠 Exploring **RAG systems, LLM agents, and GenAI tooling** alongside classic ML workflows.
 - 🚀 Open to collaborating on anything AI, ML, or full-stack web related — let's build something great together!
 
